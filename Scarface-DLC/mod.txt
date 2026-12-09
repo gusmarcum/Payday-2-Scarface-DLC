@@ -1,0 +1,13 @@
+{
+  "name": "Scarface-DLC",
+  "description": "Unlocks the discontinued Scarface DLC (character + heist) without affecting purchased DLC",
+  "author": "Gus Marcum",
+  "contact": "https://github.com/GusMarcum",
+  "version": "1.0",
+  "hooks": [
+    {
+      "hook_id": "lib/managers/dlcmanager",
+      "script_path": "mod/scarface_dlc_unlocker.lua"
+    }
+  ]
+}
