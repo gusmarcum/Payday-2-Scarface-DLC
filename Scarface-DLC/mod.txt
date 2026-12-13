@@ -1,9 +1,9 @@
 {
   "name": "Scarface-DLC",
-  "description": "Unlocks the discontinued Scarface DLC (character + heist) without affecting purchased DLC",
+  "description": "Unlocks the delisted Scarface Character Pack without affecting any other DLC",
   "author": "Gus Marcum",
   "contact": "https://github.com/GusMarcum",
-  "version": "1.0",
+  "version": "1.1",
   "hooks": [
     {
       "hook_id": "lib/managers/dlcmanager",

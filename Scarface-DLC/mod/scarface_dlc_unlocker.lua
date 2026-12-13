@@ -1,5 +1,5 @@
+-- Only the delisted Scarface Character Pack. The Scarface Heist ("friend") is still sold, so it is left alone.
 local SCARFACE_DLCS = {
-	friend = true,
 	chico = true,
 }
 
